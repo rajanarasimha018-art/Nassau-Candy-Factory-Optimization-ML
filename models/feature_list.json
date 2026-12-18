@@ -1,0 +1,46 @@
+{
+  "categorical_columns": [
+    "Product Name",
+    "Factory",
+    "Region",
+    "Ship Mode"
+  ],
+  "encoded_columns": [
+    "Product Name_Enc",
+    "Factory_Enc",
+    "Region_Enc",
+    "Ship Mode_Enc"
+  ],
+  "numeric_columns": [
+    "Distance_KM_Clean",
+    "Sales_Clean",
+    "Units",
+    "Profit_Margin_Clean",
+    "Unit_Cost_Clean",
+    "Factory_Lat",
+    "Factory_Lon",
+    "Dest_Lat",
+    "Dest_Lon",
+    "Order_Month",
+    "Order_Quarter",
+    "Order_DayOfWeek"
+  ],
+  "all_features": [
+    "Product Name_Enc",
+    "Factory_Enc",
+    "Region_Enc",
+    "Ship Mode_Enc",
+    "Distance_KM_Clean",
+    "Sales_Clean",
+    "Units",
+    "Profit_Margin_Clean",
+    "Unit_Cost_Clean",
+    "Factory_Lat",
+    "Factory_Lon",
+    "Dest_Lat",
+    "Dest_Lon",
+    "Order_Month",
+    "Order_Quarter",
+    "Order_DayOfWeek"
+  ]
+}

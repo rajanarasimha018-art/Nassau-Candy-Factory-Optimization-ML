@@ -1,0 +1,40 @@
+{
+  "best_model": "Random Forest Regressor",
+  "models": {
+    "Linear Regression": {
+      "RMSE": 1.2196,
+      "MAE": 1.0026,
+      "R2": 0.514
+    },
+    "Random Forest Regressor": {
+      "RMSE": 0.9573,
+      "MAE": 0.7677,
+      "R2": 0.7006
+    },
+    "Gradient Boosting Regressor": {
+      "RMSE": 0.9763,
+      "MAE": 0.7887,
+      "R2": 0.6885
+    }
+  },
+  "raw_date_diff_stats": {
+    "count": 10194,
+    "mean": 1320.84,
+    "std": 262.44,
+    "min": 904,
+    "median": 1274,
+    "max": 1642,
+    "cluster_904_count": 2051,
+    "cluster_1269_count": 4764,
+    "cluster_1635_count": 3379
+  },
+  "corrected_lead_time_stats": {
+    "mean": 3.961,
+    "std": 1.758,
+    "min": 0,
+    "median": 4.0,
+    "max": 11
+  },
+  "dataset_rows": 10194,
+  "dataset_cols": 38
+}

@@ -1,0 +1,15 @@
+{
+  "total_orders": 10194,
+  "total_combos": 154,
+  "reallocated_combos": 112,
+  "recommendation_coverage_pct": 72.73,
+  "avg_lead_time_reduction_pct": 21.19,
+  "avg_distance_saved_km": 1372.35,
+  "avg_margin_impact_pct": 12.71,
+  "best_model": "Random Forest Regressor",
+  "best_model_r2": 0.7006,
+  "best_model_rmse": 0.9573,
+  "clustered_routes_count": 53,
+  "congested_routes_count": 25,
+  "low_sample_warnings_count": 70
+}

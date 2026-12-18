@@ -1,0 +1,54 @@
+Factory,Region,Product Name,Division,Avg_Lead_Time,Avg_Distance_KM,Avg_Profit_Margin,Total_Sales,Total_Profit,Order_Volume,Cluster_ID,Cluster_Label,Congestion_Flag
+Lot's O' Nuts,Atlantic,Wonka Bar - Fudge Mallows,Chocolate,3.8905109489051095,3246.9497779257417,0.6666666666666666,7228.8,4819.2,548,2,High-Volume Core Corridor,False
+Lot's O' Nuts,Atlantic,Wonka Bar - Nutty Crunch Surprise,Chocolate,3.9,3253.794043900286,0.7134670487106017,6480.93,4623.93,490,2,High-Volume Core Corridor,False
+Lot's O' Nuts,Atlantic,Wonka Bar -Scrumdiddlyumptious,Chocolate,3.8491171749598716,3271.9132981542325,0.6944444444444444,8456.4,5872.5,623,2,High-Volume Core Corridor,False
+Lot's O' Nuts,Gulf,Wonka Bar - Fudge Mallows,Chocolate,3.893470790378007,2688.8038832041348,0.6666666666666666,3895.2000000000003,2596.8,291,2,High-Volume Core Corridor,False
+Lot's O' Nuts,Gulf,Wonka Bar - Nutty Crunch Surprise,Chocolate,3.956081081081081,2660.9382809937974,0.7134670487106017,3797.1200000000003,2709.12,296,2,High-Volume Core Corridor,False
+Lot's O' Nuts,Gulf,Wonka Bar -Scrumdiddlyumptious,Chocolate,4.016129032258065,2691.56306261278,0.6944444444444444,4330.8,3007.5,310,2,High-Volume Core Corridor,False
+Lot's O' Nuts,Interior,Wonka Bar - Fudge Mallows,Chocolate,3.978048780487805,1842.414579160085,0.6666666666666666,5742.0,3828.0,410,3,Moderate-Lag Regional Route,True
+Lot's O' Nuts,Interior,Wonka Bar - Nutty Crunch Surprise,Chocolate,3.97787610619469,1859.9575906764953,0.7134670487106017,5912.06,4218.06,452,3,Moderate-Lag Regional Route,True
+Lot's O' Nuts,Interior,Wonka Bar -Scrumdiddlyumptious,Chocolate,4.117647058823529,1800.5817840318007,0.6944444444444444,6202.8,4307.5,459,3,Moderate-Lag Regional Route,True
+Lot's O' Nuts,Pacific,Wonka Bar - Fudge Mallows,Chocolate,4.052724077328647,999.8883268803021,0.6666666666666666,8024.400000000001,5349.6,569,3,Moderate-Lag Regional Route,True
+Lot's O' Nuts,Pacific,Wonka Bar - Nutty Crunch Surprise,Chocolate,3.86013986013986,984.5349196467803,0.7134670487106017,7384.84,5268.84,572,3,Moderate-Lag Regional Route,True
+Lot's O' Nuts,Pacific,Wonka Bar -Scrumdiddlyumptious,Chocolate,3.8139880952380953,980.6189630680567,0.6944444444444444,8884.8,6170.0,672,3,Moderate-Lag Regional Route,True
+Secret Factory,Atlantic,Lickable Wallpaper,Other,3.6285714285714286,1191.5348504626136,0.5,2780.0,1390.0,35,0,Fast / Short-Haul Express,False
+Secret Factory,Atlantic,Wonka Gum,Other,3.945945945945946,1162.4219242623847,0.52,211.25,109.85,37,0,Fast / Short-Haul Express,False
+Secret Factory,Gulf,Everlasting Gobstopper,Sugar,4.0,1722.2493694741324,0.8,40.0,32.0,1,1,Slow / Long-Haul Bottleneck,True
+Secret Factory,Gulf,Lickable Wallpaper,Other,3.6,960.3327709479747,0.5,740.0,370.0,10,0,Fast / Short-Haul Express,False
+Secret Factory,Gulf,Wonka Gum,Other,4.038461538461538,1201.0909693698293,0.52,150.0,78.0,26,0,Fast / Short-Haul Express,False
+Secret Factory,Interior,Everlasting Gobstopper,Sugar,6.0,1313.7789182738672,0.8,30.0,24.0,1,1,Slow / Long-Haul Bottleneck,True
+Secret Factory,Interior,Lickable Wallpaper,Other,3.3333333333333335,534.9277446654291,0.5,1420.0,710.0,15,0,Fast / Short-Haul Express,False
+Secret Factory,Interior,Wonka Gum,Other,3.4827586206896552,728.7644371220409,0.52,140.0,72.8,29,0,Fast / Short-Haul Express,False
+Secret Factory,Pacific,Everlasting Gobstopper,Sugar,1.0,1277.5014311253053,0.8,60.0,48.0,1,0,Fast / Short-Haul Express,False
+Secret Factory,Pacific,Lickable Wallpaper,Other,4.0,2366.2843881883887,0.5,2920.0,1460.0,34,1,Slow / Long-Haul Bottleneck,True
+Secret Factory,Pacific,Wonka Gum,Other,3.2857142857142856,2299.562511633401,0.52,96.25,50.05,28,0,Fast / Short-Haul Express,False
+Sugar Shack,Atlantic,Fizzy Lifting Drinks,Sugar,3.5,1751.6185232600533,0.6,33.75,20.25,2,0,Fast / Short-Haul Express,False
+Sugar Shack,Atlantic,Fun Dip,Sugar,6.0,1784.7947046607346,0.39999999999999997,6.0,2.4,1,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Atlantic,Laffy Taffy,Sugar,4.166666666666667,1758.997973091982,0.6231155778894473,27.86,17.36,6,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Atlantic,Nerds,Sugar,4.5,1768.206613960394,0.4666666666666666,15.0,7.0,4,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Atlantic,SweeTARTS,Sugar,5.2,1783.3264209729798,0.4666666666666667,36.0,16.8,5,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Gulf,Fizzy Lifting Drinks,Sugar,5.0,2585.667587405451,0.6,15.0,9.0,1,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Gulf,Fun Dip,Sugar,3.0,1581.011295943569,0.39999999999999997,1.5,0.6,1,0,Fast / Short-Haul Express,False
+Sugar Shack,Gulf,Laffy Taffy,Sugar,5.5,2585.667587405451,0.6231155778894473,21.89,13.64,2,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Interior,Fizzy Lifting Drinks,Sugar,4.0,1041.7623936568266,0.6,18.75,11.25,2,0,Fast / Short-Haul Express,False
+Sugar Shack,Interior,Fun Dip,Sugar,2.0,1035.7860151774069,0.4,4.5,1.8,1,0,Fast / Short-Haul Express,False
+Sugar Shack,Interior,Laffy Taffy,Sugar,3.0,1047.738772136246,0.6231155778894473,1.99,1.24,1,0,Fast / Short-Haul Express,False
+Sugar Shack,Interior,SweeTARTS,Sugar,4.25,1687.7693403591654,0.4666666666666666,19.5,9.1,4,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Pacific,Fizzy Lifting Drinks,Sugar,5.0,2041.8908374620464,0.6,11.25,6.75,1,1,Slow / Long-Haul Bottleneck,True
+Sugar Shack,Pacific,Laffy Taffy,Sugar,3.0,1884.9991993084464,0.6231155778894473,1.99,1.24,1,0,Fast / Short-Haul Express,False
+Sugar Shack,Pacific,SweeTARTS,Sugar,3.0,2338.179365369098,0.4666666666666666,6.0,2.8,1,0,Fast / Short-Haul Express,False
+The Other Factory,Atlantic,Hair Toffee,Sugar,4.0,1518.732305734222,0.7777777777777778,22.5,17.5,1,1,Slow / Long-Haul Bottleneck,True
+The Other Factory,Atlantic,Kazookles,Other,3.864864864864865,1451.8212276687377,0.07692307692307693,484.25,37.25,37,0,Fast / Short-Haul Express,False
+The Other Factory,Gulf,Hair Toffee,Sugar,0.0,922.9551550099125,0.7777777777777778,9.0,7.0,1,0,Fast / Short-Haul Express,False
+The Other Factory,Gulf,Kazookles,Other,3.5555555555555554,730.3159267866467,0.07692307692307693,253.5,19.5,18,0,Fast / Short-Haul Express,False
+The Other Factory,Interior,Kazookles,Other,3.8181818181818183,781.3119794526806,0.07692307692307693,126.75,9.75,11,0,Fast / Short-Haul Express,False
+The Other Factory,Pacific,Hair Toffee,Sugar,4.5,2324.0385198423146,0.7777777777777778,45.0,35.0,2,1,Slow / Long-Haul Bottleneck,True
+The Other Factory,Pacific,Kazookles,Other,3.6666666666666665,2612.9814667685487,0.07692307692307693,341.25,26.25,30,0,Fast / Short-Haul Express,False
+Wicked Choccy's,Atlantic,Wonka Bar - Milk Chocolate,Chocolate,4.046948356807512,1225.0271019977652,0.6492307692307693,7592.0,4928.96,639,3,Moderate-Lag Regional Route,True
+Wicked Choccy's,Atlantic,Wonka Bar - Triple Dazzle Caramel,Chocolate,3.878136200716846,1146.7144789584504,0.6533333333333333,7822.5,5110.7,558,3,Moderate-Lag Regional Route,True
+Wicked Choccy's,Gulf,Wonka Bar - Milk Chocolate,Chocolate,4.006006006006006,571.6452153226893,0.6492307692307693,4407.0,2861.16,333,3,Moderate-Lag Regional Route,True
+Wicked Choccy's,Gulf,Wonka Bar - Triple Dazzle Caramel,Chocolate,4.039393939393939,551.8397815087383,0.6533333333333334,4586.25,2996.35,330,3,Moderate-Lag Regional Route,True
+Wicked Choccy's,Interior,Wonka Bar - Milk Chocolate,Chocolate,4.1002004008016035,1436.2978728151638,0.6492307692307692,6074.25,3943.59,499,3,Moderate-Lag Regional Route,True
+Wicked Choccy's,Interior,Wonka Bar - Triple Dazzle Caramel,Chocolate,4.113082039911308,1432.5759951694724,0.6533333333333334,6345.0,4145.4,451,3,Moderate-Lag Regional Route,True
+Wicked Choccy's,Pacific,Wonka Bar - Milk Chocolate,Chocolate,4.0525525525525525,3440.205026273846,0.6492307692307693,8794.5,5709.66,666,2,High-Volume Core Corridor,False
+Wicked Choccy's,Pacific,Wonka Bar - Triple Dazzle Caramel,Chocolate,3.9334319526627217,3463.4859817836104,0.6533333333333334,9731.25,6357.75,676,2,High-Volume Core Corridor,False
